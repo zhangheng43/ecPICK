@@ -1,0 +1,11 @@
+tensorflow==2.15.1
+shap==0.46.0
+numpy==1.26.4
+pandas==2.2.2
+openslide-python==1.4.1
+pydicom==3.0.1
+imageio==2.36.0
+opencv-python==4.10.0.84
+scikit-image==0.24.0
+matplotlib==3.9.2
+openpyxl==3.1.5
