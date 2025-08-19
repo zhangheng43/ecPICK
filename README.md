@@ -14,7 +14,7 @@ cd ecPICK
 pip install -r requirements.txt
 ```
 
-OpenSlide DLL files (must be placed in the `openslide/bin/` directory)
+Download H5 Model file `combined_model.h5` [here](https://doi.org/10.5281/zenodo.16901318) and place it in the `model/` directory.
 
 ## Usage
 
